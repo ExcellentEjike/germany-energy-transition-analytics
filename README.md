@@ -27,6 +27,7 @@ This repository tracks and analyzes the intersection of renewable energy penetra
 * **SMARD.de** (Federal Network Agency / Bundesnetzagentur) for actual generation, consumption, and market prices.
    ```bash 
    Data_Source = https://www.smard.de/home/downloadcenter/download-marktdaten/
+   https://api.energy-charts.info/?
   
 
 ## Tech Stack & Tooling
